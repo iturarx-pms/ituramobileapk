@@ -14,7 +14,7 @@
         <span class="brand-mark">IT</span>
         <span class="brand-name">itura</span>
       </a>
-      <a class="nav-cta" href="https://github.com/iturarx-pms/ituramobileapk/releases/latest/download/itura-release.apk">Download</a>
+      <a class="nav-cta" data-apk-link href="https://github.com/iturarx-pms/ituramobileapk/releases/latest/download/itura-release.apk">Download</a>
     </div>
   </header>
 
@@ -22,6 +22,7 @@
     <div class="badge">
       <span class="badge-dot"></span>
       ANDROID · FREE
+      <span class="badge-version" data-release-version hidden></span>
     </div>
 
     <h1 class="headline">
@@ -35,7 +36,7 @@
     </p>
 
     <div class="cta-row">
-      <a class="btn btn-primary" href="https://github.com/iturarx-pms/ituramobileapk/releases/latest/download/itura-release.apk">
+      <a class="btn btn-primary" data-apk-link href="https://github.com/iturarx-pms/ituramobileapk/releases/latest/download/itura-release.apk">
         <svg class="btn-icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
           <path d="M12 3v12m0 0l-4-4m4 4l4-4M5 21h14" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
         </svg>
@@ -44,7 +45,7 @@
       <a class="btn btn-secondary" href="https://github.com/iturarx-pms/ituramobileapk/releases">All releases</a>
     </div>
 
-    <p class="fineprint">Android 8.0+ &middot; Free &middot; Nothing extra to install</p>
+    <p class="fineprint"><a class="version-link" data-release-link href="https://github.com/iturarx-pms/ituramobileapk/releases/latest">Latest: <span data-release-version>see releases</span></a> &middot; Android 8.0+ &middot; Free &middot; Nothing extra to install</p>
   </main>
 
   <footer class="footer">
@@ -54,5 +55,6 @@
   <script>
     document.getElementById('year').textContent = new Date().getFullYear();
   </script>
+  <script src="version.js" defer></script>
 </body>
 </html>
